@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RJK Hypnosis — Store</title>
+<meta name="description" content="Pendulums and a companion workbook for the unconscious work you do between sessions — from RJK Hypnosis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+  :root{
+    --black:#0a0a0b;
+    --ink:#1a1b1e;
+    --ink-soft:#54575f;
+    --paper:#f6f4ee;
+    --paper-alt:#eeebe1;
+    --line:rgba(18,52,71,0.14);
+    --blue:#123448;
+    --blue-mid:#1f5570;
+    --blue-bright:#2f7fa3;
+    --serif:'Fraunces', Georgia, serif;
+    --sans:'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --wrap: 1180px;
+  }
+
+  *,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+
+  html{ scroll-behavior:smooth; }
+
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-weight:400;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  img{ max-width:100%; display:block; }
+
+  a{ color:inherit; }
+
+  .wrap{
+    max-width:var(--wrap);
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  /* ───────────────────────── HEADER / NAV ───────────────────────── */
+
+  .site-header{
+    position:sticky;
+    top:0;
+    z-index:50;
+    background:var(--black);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+  }
+
+  .nav-row{
+    max-width:var(--wrap);
+    margin:0 auto;
+    padding:20px 28px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+  }
+
+  .brand{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:1.05rem;
+    letter-spacing:0.14em;
+    color:#f6f4ee;
+    text-decoration:none;
+  }
+
+  .nav-links{
+    display:flex;
+    align-items:center;
+    gap:34px;
+    list-style:none;
+    font-size:0.86rem;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+  }
+
+  .nav-links a{
+    text-decoration:none;
+    color:rgba(246,244,238,0.55);
+    padding-bottom:4px;
+    border-bottom:1px solid transparent;
+    transition:color .2s ease, border-color .2s ease;
+  }
+
+  .nav-links a:hover{ color:#f6f4ee; }
+
+  .nav-links a.current{
+    color:#f6f4ee;
+    border-bottom-color:var(--blue-bright);
+  }
+
+  /* ───────────────────────── BANNER / HERO ───────────────────────── */
+
+  .banner{
+    background:var(--black);
+    padding:56px 28px 72px;
+    text-align:center;
+  }
+
+  .banner-mark{
+    width:100%;
+    max-width:300px;
+    margin:0 auto;
+  }
+
+  .hero{
+    background:var(--paper);
+    padding:88px 28px 100px;
+  }
+
+  .hero-inner{
+    max-width:760px;
+    margin:0 auto;
+    text-align:center;
+  }
+
+  .eyebrow{
+    display:inline-block;
+    font-size:0.78rem;
+    letter-spacing:0.2em;
+    text-transform:uppercase;
+    color:var(--blue-mid);
+    font-weight:600;
+    margin-bottom:22px;
+  }
+
+  .hero h1{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(2.6rem, 6vw, 4.6rem);
+    line-height:1.05;
+    letter-spacing:-0.01em;
+    color:var(--ink);
+    margin-bottom:26px;
+  }
+
+  .hero h1 em{
+    font-style:italic;
+    font-weight:400;
+    color:var(--blue-mid);
+  }
+
+  .hero-sub{
+    font-size:1.14rem;
+    color:var(--ink-soft);
+    max-width:560px;
+    margin:0 auto 40px;
+  }
+
+  .btn{
+    display:inline-block;
+    background:var(--blue);
+    color:#f6f4ee;
+    text-decoration:none;
+    font-size:0.86rem;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    font-weight:600;
+    padding:17px 38px;
+    border-radius:2px;
+    transition:background .2s ease, transform .2s ease;
+    border:none;
+    cursor:pointer;
+  }
+
+  .btn:hover{ background:var(--blue-mid); transform:translateY(-1px); }
+
+  /* ───────────────────────── DIVIDER / LANTERN MARK ───────────────────────── */
+
+  .divider{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 0 8px;
+    color:var(--blue-mid);
+    opacity:0.65;
+  }
+
+  /* ───────────────────────── SECTION SCAFFOLD ───────────────────────── */
+
+  section.block{
+    padding:104px 28px;
+  }
+
+  section.block.alt{
+    background:var(--paper-alt);
+  }
+
+  .block-inner{
+    max-width:var(--wrap);
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:220px 1fr;
+    gap:60px;
+  }
+
+  .section-kicker{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+
+  .kicker-num{
+    font-family:var(--serif);
+    font-style:italic;
+    font-size:2.6rem;
+    color:var(--blue-bright);
+    line-height:1;
+  }
+
+  .kicker-line{
+    width:40px;
+    height:1px;
+    background:var(--blue-mid);
+  }
+
+  .kicker-label{
+    font-size:0.78rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+  }
+
+  .block-content h2{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(1.9rem, 3.4vw, 2.7rem);
+    line-height:1.15;
+    letter-spacing:-0.01em;
+    margin-bottom:28px;
+    max-width:18ch;
+  }
+
+  .block-content p{
+    font-size:1.05rem;
+    color:var(--ink-soft);
+    max-width:62ch;
+    margin-bottom:20px;
+  }
+
+  .block-content p:last-child{ margin-bottom:0; }
+
+  .block-content p strong{ color:var(--ink); font-weight:600; }
+
+  /* ───────────────────────── PRODUCT GRID ───────────────────────── */
+
+  .product-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:32px;
+    max-width:none;
+    margin-top:8px;
+  }
+
+  .product-card{
+    background:var(--paper);
+    border:1px solid var(--line);
+    display:flex;
+    flex-direction:column;
+  }
+
+  section.block.alt .product-card{ background:var(--paper); }
+
+  .product-media{
+    aspect-ratio:1/1;
+    overflow:hidden;
+    background:var(--paper-alt);
+  }
+
+  .product-media img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+  }
+
+  .product-media.empty{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:
+      repeating-linear-gradient(135deg, rgba(18,52,71,0.06) 0 2px, transparent 2px 14px);
+    border-bottom:1px solid var(--line);
+  }
+
+  .product-media.empty span{
+    font-size:0.68rem;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--blue-mid);
+    border:1px solid var(--blue-mid);
+    padding:7px 14px;
+    background:var(--paper);
+    text-align:center;
+  }
+
+  .product-body{
+    padding:28px;
+    display:flex;
+    flex-direction:column;
+    flex:1;
+  }
+
+  .product-flag{
+    display:inline-block;
+    font-size:0.65rem;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--blue-bright);
+    font-weight:600;
+    margin-bottom:12px;
+  }
+
+  .product-name{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:1.3rem;
+    margin-bottom:10px;
+  }
+
+  .product-desc{
+    font-size:0.95rem;
+    color:var(--ink-soft);
+    margin-bottom:22px;
+    flex:1;
+  }
+
+  .product-buy-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    padding-top:18px;
+    border-top:1px solid var(--line);
+  }
+
+  .price{
+    font-size:0.72rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--blue-mid);
+    font-style:italic;
+  }
+
+  .btn-buy{
+    display:inline-block;
+    background:var(--blue);
+    color:#f6f4ee;
+    text-decoration:none;
+    font-size:0.72rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    font-weight:600;
+    padding:11px 20px;
+    border-radius:2px;
+    transition:background .2s ease;
+    white-space:nowrap;
+  }
+
+  .btn-buy:hover{ background:var(--blue-mid); }
+
+  .buy-note{
+    display:block;
+    font-size:0.65rem;
+    color:var(--ink-soft);
+    opacity:0.75;
+    margin-top:6px;
+    text-align:right;
+  }
+
+  /* ───────────────────────── BUNDLE CALLOUT ───────────────────────── */
+
+  .bundle-card{
+    margin-top:8px;
+    background:var(--black);
+    color:#f6f4ee;
+    padding:44px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:32px;
+    flex-wrap:wrap;
+  }
+
+  .bundle-text h3{
+    font-family:var(--serif);
+    font-weight:500;
+    font-style:italic;
+    font-size:1.6rem;
+    margin-bottom:10px;
+  }
+
+  .bundle-text p{
+    color:rgba(246,244,238,0.68);
+    font-size:0.98rem;
+    max-width:46ch;
+  }
+
+  .bundle-buy{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-end;
+    gap:10px;
+    flex-shrink:0;
+  }
+
+  .bundle-buy .price{
+    color:var(--blue-bright);
+  }
+
+  .bundle-buy .buy-note{
+    color:rgba(246,244,238,0.55);
+  }
+
+  /* ───────────────────────── FOOTER ───────────────────────── */
+
+  footer{
+    background:var(--paper-alt);
+    padding:56px 28px 40px;
+    text-align:center;
+    border-top:1px solid var(--line);
+  }
+
+  .footer-brand{
+    font-family:var(--serif);
+    font-weight:500;
+    letter-spacing:0.14em;
+    font-size:1rem;
+    margin-bottom:10px;
+  }
+
+  .footer-tagline{
+    color:var(--ink-soft);
+    font-size:0.95rem;
+    margin-bottom:18px;
+  }
+
+  .footer-ig{
+    font-size:0.82rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--blue-mid);
+  }
+
+  .footer-fine{
+    margin-top:28px;
+    font-size:0.72rem;
+    color:var(--ink-soft);
+    opacity:0.7;
+  }
+
+  /* ───────────────────────── RESPONSIVE ───────────────────────── */
+
+  @media (max-width:860px){
+    .block-inner{ grid-template-columns:1fr; gap:24px; }
+    .section-kicker{ flex-direction:row; align-items:center; }
+    .kicker-num{ font-size:1.6rem; }
+    .kicker-line{ display:none; }
+    .product-grid{ grid-template-columns:1fr; }
+    section.block{ padding:76px 22px; }
+    .banner{ padding:40px 22px 52px; }
+    .hero{ padding:64px 22px 72px; }
+    .nav-row{ padding:16px 22px; }
+    .nav-links{ gap:20px; }
+    .bundle-card{ padding:32px 24px; }
+    .bundle-buy{ align-items:flex-start; width:100%; }
+    .bundle-buy .buy-note{ text-align:left; }
+  }
+
+  @media (prefers-color-scheme: dark){
+    /* Intentional editorial design — the page keeps its off-white body
+       regardless of system theme, matching the coaching page. */
+  }
+
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-row">
+    <a href="index.html" class="brand">RJK HYPNOSIS</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Coaching</a></li>
+      <li><a href="store.html" class="current">Store</a></li>
+    </ul>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<section class="banner">
+  <img src="logo.png" alt="RJK Hypnosis — a hooded figure holding a lantern aloft" class="banner-mark">
+</section>
+
+<section class="hero">
+  <div class="hero-inner">
+    <span class="eyebrow">The RJK Hypnosis Store</span>
+    <h1>Take the Work <em>Home</em></h1>
+    <p class="hero-sub">A pendulum and companion workbook for the unconscious work you do between sessions — the same simple tools used in the room, built for practice on your own.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </div>
+</section>
+
+<!-- 01 — Why a Pendulum -->
+<section class="block">
+  <div class="block-inner">
+    <div class="section-kicker">
+      <span class="kicker-num">01</span>
+      <span class="kicker-line"></span>
+      <span class="kicker-label">Why a Pendulum</span>
+    </div>
+    <div class="block-content">
+      <h2>A Simple Way to Hear the Unconscious Mind</h2>
+      <p>A pendulum isn't a trick — it's a way of watching your own ideomotor response: the small, involuntary movements your body makes in answer to a question, before your conscious mind has finished thinking about it. It's the same layer of the mind the coaching work is aimed at — the one running reaction speed and composure faster than conscious thought can keep up with.</p>
+      <p>Held still with a clear question in mind, the pendulum gives that layer a way to answer honestly — no different in principle from a hand tensing before you've decided to throw.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true">
+  <svg width="18" height="24" viewBox="0 0 18 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="9" cy="2.4" r="1.4" fill="currentColor"/>
+    <path d="M9 4.6V7" stroke="currentColor" stroke-width="1.1"/>
+    <rect x="3.5" y="7" width="11" height="12.5" rx="1.4" stroke="currentColor" stroke-width="1.1"/>
+    <line x1="3.5" y1="11" x2="14.5" y2="11" stroke="currentColor" stroke-width="0.9"/>
+    <line x1="3.5" y1="16" x2="14.5" y2="16" stroke="currentColor" stroke-width="0.9"/>
+    <path d="M9 19.5V23" stroke="currentColor" stroke-width="1.1"/>
+  </svg>
+</div>
+
+<!-- 02 — Products -->
+<section class="block alt" id="products">
+  <div class="block-inner">
+    <div class="section-kicker">
+      <span class="kicker-num">02</span>
+      <span class="kicker-line"></span>
+      <span class="kicker-label">Shop</span>
+    </div>
+    <div class="block-content">
+      <h2>Pendulums &amp; Workbook</h2>
+      <div class="product-grid">
+
+        <div class="product-card">
+          <div class="product-media empty">
+            <span>Product photo to be added</span>
+          </div>
+          <div class="product-body">
+            <span class="product-flag">Placeholder — confirm price</span>
+            <h3 class="product-name">Pendulum — Clear Quartz</h3>
+            <p class="product-desc">The clearest signal of the three — often the first pendulum people reach for. Amplifies focus without adding its own noise.</p>
+            <div class="product-buy-row">
+              <span class="price">Add price</span>
+              <!-- TODO: replace href with Stripe Payment Link for this product -->
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+            <span class="buy-note">Payment link pending</span>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-media empty">
+            <span>Product photo to be added</span>
+          </div>
+          <div class="product-body">
+            <span class="product-flag">Placeholder — confirm price</span>
+            <h3 class="product-name">Pendulum — Rose Quartz</h3>
+            <p class="product-desc">A softer weight, suited to calm and self-compassion work — for the sessions that need gentleness more than force.</p>
+            <div class="product-buy-row">
+              <span class="price">Add price</span>
+              <!-- TODO: replace href with Stripe Payment Link for this product -->
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+            <span class="buy-note">Payment link pending</span>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-media empty">
+            <span>Product photo to be added</span>
+          </div>
+          <div class="product-body">
+            <span class="product-flag">Placeholder — confirm price</span>
+            <h3 class="product-name">Pendulum — Black Obsidian</h3>
+            <p class="product-desc">Heavier and grounding — useful when the signal needs to cut through nerves or adrenaline rather than sit quietly under them.</p>
+            <div class="product-buy-row">
+              <span class="price">Add price</span>
+              <!-- TODO: replace href with Stripe Payment Link for this product -->
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+            <span class="buy-note">Payment link pending</span>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-media empty">
+            <span>Product photo to be added</span>
+          </div>
+          <div class="product-body">
+            <span class="product-flag">Placeholder — confirm price &amp; format</span>
+            <h3 class="product-name">The Ideomotor Workbook</h3>
+            <p class="product-desc">A structured companion to the pendulum work — prompts for tracking pressure, fear, and progress between sessions, camp to camp.</p>
+            <div class="product-buy-row">
+              <span class="price">Add price</span>
+              <!-- TODO: replace href with Stripe Payment Link for this product -->
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+            <span class="buy-note">Payment link pending</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true">
+  <svg width="18" height="24" viewBox="0 0 18 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="9" cy="2.4" r="1.4" fill="currentColor"/>
+    <path d="M9 4.6V7" stroke="currentColor" stroke-width="1.1"/>
+    <rect x="3.5" y="7" width="11" height="12.5" rx="1.4" stroke="currentColor" stroke-width="1.1"/>
+    <line x1="3.5" y1="11" x2="14.5" y2="11" stroke="currentColor" stroke-width="0.9"/>
+    <line x1="3.5" y1="16" x2="14.5" y2="16" stroke="currentColor" stroke-width="0.9"/>
+    <path d="M9 19.5V23" stroke="currentColor" stroke-width="1.1"/>
+  </svg>
+</div>
+
+<!-- 03 — Bundle -->
+<section class="block">
+  <div class="block-inner">
+    <div class="section-kicker">
+      <span class="kicker-num">03</span>
+      <span class="kicker-line"></span>
+      <span class="kicker-label">Best Value</span>
+    </div>
+    <div class="block-content">
+      <h2>The Complete Set</h2>
+      <div class="bundle-card">
+        <div class="bundle-text">
+          <h3>Any pendulum + the workbook</h3>
+          <p>Choose one pendulum and pair it with The Ideomotor Workbook — priced together at a discount to buying separately.</p>
+        </div>
+        <div class="bundle-buy">
+          <span class="price">Add bundle price</span>
+          <!-- TODO: replace href with Stripe Payment Link for the bundle -->
+          <a href="#" class="btn-buy">Buy the Set</a>
+          <span class="buy-note">Payment link pending</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-brand">RJK HYPNOSIS</div>
+  <p class="footer-tagline">Mental clarity, under pressure.</p>
+  <p class="footer-ig">@rjkhypnosis</p>
+  <p class="footer-fine">Store page — prices, payment links, and product photos are placeholders pending setup. © RJK Hypnosis.</p>
+</footer>
+
+</body>
+</html>
