@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RJK Hypnosis — Mental Performance Coaching for Fighters</title>
+<meta name="description" content="One-to-one mental performance coaching for fighters. Hypnosis and NLP built into camp, sparring, and fight week — with Rylee Kellahan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+  :root{
+    --black:#0a0a0b;
+    --ink:#1a1b1e;
+    --ink-soft:#54575f;
+    --paper:#f6f4ee;
+    --paper-alt:#eeebe1;
+    --line:rgba(18,52,71,0.14);
+    --blue:#123448;
+    --blue-mid:#1f5570;
+    --blue-bright:#2f7fa3;
+    --serif:'Fraunces', Georgia, serif;
+    --sans:'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --wrap: 1180px;
+  }
+
+  *,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+
+  html{ scroll-behavior:smooth; }
+
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-weight:400;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  img{ max-width:100%; display:block; }
+
+  a{ color:inherit; }
+
+  .wrap{
+    max-width:var(--wrap);
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  /* ───────────────────────── HEADER / NAV ───────────────────────── */
+
+  .site-header{
+    position:sticky;
+    top:0;
+    z-index:50;
+    background:var(--black);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+  }
+
+  .nav-row{
+    max-width:var(--wrap);
+    margin:0 auto;
+    padding:20px 28px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+  }
+
+  .brand{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:1.05rem;
+    letter-spacing:0.14em;
+    color:#f6f4ee;
+    text-decoration:none;
+  }
+
+  .nav-links{
+    display:flex;
+    align-items:center;
+    gap:34px;
+    list-style:none;
+    font-size:0.86rem;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+  }
+
+  .nav-links a{
+    text-decoration:none;
+    color:rgba(246,244,238,0.55);
+    padding-bottom:4px;
+    border-bottom:1px solid transparent;
+    transition:color .2s ease, border-color .2s ease;
+  }
+
+  .nav-links a:hover{ color:#f6f4ee; }
+
+  .nav-links a.current{
+    color:#f6f4ee;
+    border-bottom-color:var(--blue-bright);
+  }
+
+  /* ───────────────────────── BANNER / HERO ───────────────────────── */
+
+  .banner{
+    background:var(--black);
+    padding:56px 28px 72px;
+    text-align:center;
+  }
+
+  .banner-mark{
+    width:100%;
+    max-width:300px;
+    margin:0 auto;
+  }
+
+  .hero{
+    background:var(--paper);
+    padding:88px 28px 100px;
+  }
+
+  .hero-inner{
+    max-width:760px;
+    margin:0 auto;
+    text-align:center;
+  }
+
+  .eyebrow{
+    display:inline-block;
+    font-size:0.78rem;
+    letter-spacing:0.2em;
+    text-transform:uppercase;
+    color:var(--blue-mid);
+    font-weight:600;
+    margin-bottom:22px;
+  }
+
+  .hero h1{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(2.6rem, 6vw, 4.6rem);
+    line-height:1.05;
+    letter-spacing:-0.01em;
+    color:var(--ink);
+    margin-bottom:26px;
+  }
+
+  .hero h1 em{
+    font-style:italic;
+    font-weight:400;
+    color:var(--blue-mid);
+  }
+
+  .hero-sub{
+    font-size:1.14rem;
+    color:var(--ink-soft);
+    max-width:560px;
+    margin:0 auto 40px;
+  }
+
+  .btn{
+    display:inline-block;
+    background:var(--blue);
+    color:#f6f4ee;
+    text-decoration:none;
+    font-size:0.86rem;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    font-weight:600;
+    padding:17px 38px;
+    border-radius:2px;
+    transition:background .2s ease, transform .2s ease;
+  }
+
+  .btn:hover{ background:var(--blue-mid); transform:translateY(-1px); }
+
+  .btn-ghost{
+    display:inline-block;
+    background:transparent;
+    color:var(--blue);
+    text-decoration:none;
+    font-size:0.86rem;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    font-weight:600;
+    padding:15px 34px;
+    border:1px solid var(--blue);
+    border-radius:2px;
+    transition:background .2s ease, color .2s ease;
+  }
+
+  .btn-ghost:hover{ background:var(--blue); color:#f6f4ee; }
+
+  /* ───────────────────────── DIVIDER / LANTERN MARK ───────────────────────── */
+
+  .divider{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 0 8px;
+    color:var(--blue-mid);
+    opacity:0.65;
+  }
+
+  /* ───────────────────────── SECTION SCAFFOLD ───────────────────────── */
+
+  section.block{
+    padding:104px 28px;
+  }
+
+  section.block.alt{
+    background:var(--paper-alt);
+  }
+
+  .block-inner{
+    max-width:var(--wrap);
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:220px 1fr;
+    gap:60px;
+  }
+
+  .section-kicker{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+
+  .kicker-num{
+    font-family:var(--serif);
+    font-style:italic;
+    font-size:2.6rem;
+    color:var(--blue-bright);
+    line-height:1;
+  }
+
+  .kicker-line{
+    width:40px;
+    height:1px;
+    background:var(--blue-mid);
+  }
+
+  .kicker-label{
+    font-size:0.78rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+  }
+
+  .block-content h2{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(1.9rem, 3.4vw, 2.7rem);
+    line-height:1.15;
+    letter-spacing:-0.01em;
+    margin-bottom:28px;
+    max-width:15ch;
+  }
+
+  .block-content p{
+    font-size:1.05rem;
+    color:var(--ink-soft);
+    max-width:62ch;
+    margin-bottom:20px;
+  }
+
+  .block-content p:last-child{ margin-bottom:0; }
+
+  .block-content p strong{ color:var(--ink); font-weight:600; }
+
+  /* practical integration list */
+
+  .touchpoints{
+    margin-top:44px;
+    display:grid;
+    gap:0;
+    max-width:62ch;
+    border-top:1px solid var(--line);
+  }
+
+  .touchpoint{
+    display:grid;
+    grid-template-columns:140px 1fr;
+    gap:24px;
+    padding:24px 0;
+    border-bottom:1px solid var(--line);
+  }
+
+  .touchpoint-label{
+    font-family:var(--serif);
+    font-style:italic;
+    font-size:1.05rem;
+    color:var(--blue);
+  }
+
+  .touchpoint p{
+    margin:0;
+    font-size:1rem;
+  }
+
+  /* ───────────────────────── TESTIMONIALS ───────────────────────── */
+
+  .testi-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:32px;
+    max-width:none;
+  }
+
+  .testi-card{
+    background:var(--paper);
+    border:1px solid var(--line);
+  }
+
+  section.block.alt .testi-card{ background:var(--paper); }
+
+  .testi-media{
+    aspect-ratio:4/3;
+    overflow:hidden;
+    background:var(--paper-alt);
+  }
+
+  .testi-media img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+  }
+
+  .testi-media.empty{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:
+      repeating-linear-gradient(135deg, rgba(18,52,71,0.06) 0 2px, transparent 2px 14px);
+    border-bottom:1px solid var(--line);
+  }
+
+  .testi-media.empty span{
+    font-size:0.72rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--blue-mid);
+    border:1px solid var(--blue-mid);
+    padding:8px 16px;
+    background:var(--paper);
+  }
+
+  .testi-body{ padding:32px; }
+
+  .testi-flag{
+    display:inline-block;
+    font-size:0.68rem;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--blue-bright);
+    font-weight:600;
+    margin-bottom:14px;
+  }
+
+  .testi-quote{
+    font-family:var(--serif);
+    font-style:italic;
+    font-size:1.2rem;
+    line-height:1.45;
+    color:var(--ink);
+    margin-bottom:18px;
+  }
+
+  .testi-tag{
+    font-size:0.82rem;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+  }
+
+  /* ───────────────────────── ABOUT RYLEE ───────────────────────── */
+
+  .about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:56px;
+    align-items:start;
+  }
+
+  .about-images{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+  }
+
+  .about-images figure{ margin:0; }
+
+  .about-images .cert{
+    grid-column:1 / -1;
+    background:var(--black);
+    padding:14px;
+  }
+
+  .about-images .cert img{
+    border:1px solid rgba(255,255,255,0.14);
+  }
+
+  .about-images .cert figcaption{
+    color:rgba(246,244,238,0.7);
+  }
+
+  .about-images img{
+    width:100%;
+    aspect-ratio:4/3;
+    object-fit:cover;
+  }
+
+  .about-images .cert img{
+    aspect-ratio:auto;
+  }
+
+  .about-images figcaption{
+    font-size:0.74rem;
+    letter-spacing:0.05em;
+    color:var(--ink-soft);
+    margin-top:10px;
+  }
+
+  /* ───────────────────────── FINAL CTA ───────────────────────── */
+
+  .cta-block{
+    background:var(--black);
+    padding:104px 28px;
+    text-align:center;
+  }
+
+  .cta-inner{
+    max-width:640px;
+    margin:0 auto 56px;
+  }
+
+  .cta-inner .kicker-num{ color:var(--blue-bright); }
+
+  .cta-block h2{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(2rem, 4vw, 2.9rem);
+    color:#f6f4ee;
+    margin:18px 0 20px;
+  }
+
+  .cta-block p{
+    color:rgba(246,244,238,0.68);
+    font-size:1.08rem;
+    max-width:52ch;
+    margin:0 auto;
+  }
+
+  .calendly-wrap{
+    max-width:900px;
+    margin:0 auto;
+    background:var(--paper);
+    padding:6px;
+    overflow-x:auto;
+  }
+
+  /* ───────────────────────── FOOTER ───────────────────────── */
+
+  footer{
+    background:var(--paper-alt);
+    padding:56px 28px 40px;
+    text-align:center;
+    border-top:1px solid var(--line);
+  }
+
+  .footer-brand{
+    font-family:var(--serif);
+    font-weight:500;
+    letter-spacing:0.14em;
+    font-size:1rem;
+    margin-bottom:10px;
+  }
+
+  .footer-tagline{
+    color:var(--ink-soft);
+    font-size:0.95rem;
+    margin-bottom:18px;
+  }
+
+  .footer-ig{
+    font-size:0.82rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--blue-mid);
+  }
+
+  .footer-fine{
+    margin-top:28px;
+    font-size:0.72rem;
+    color:var(--ink-soft);
+    opacity:0.7;
+  }
+
+  /* ───────────────────────── RESPONSIVE ───────────────────────── */
+
+  @media (max-width:860px){
+    .block-inner{ grid-template-columns:1fr; gap:24px; }
+    .section-kicker{ flex-direction:row; align-items:center; }
+    .kicker-num{ font-size:1.6rem; }
+    .kicker-line{ display:none; }
+    .testi-grid{ grid-template-columns:1fr; }
+    .about-grid{ grid-template-columns:1fr; gap:36px; }
+    .touchpoint{ grid-template-columns:1fr; gap:6px; }
+    section.block{ padding:76px 22px; }
+    .banner{ padding:40px 22px 52px; }
+    .hero{ padding:64px 22px 72px; }
+    .cta-block{ padding:76px 22px; }
+    .nav-row{ padding:16px 22px; }
+    .nav-links{ gap:20px; }
+  }
+
+  /* Calendly's inline widget enforces a hard min-width:320px. On phones at
+     or near that width, side padding would push it past the viewport and
+     force horizontal scroll — so padding around it is dropped to zero
+     right at the edge instead of just shrinking. */
+  @media (max-width:400px){
+    .cta-block{ padding-left:10px; padding-right:10px; }
+    .calendly-wrap{ padding:3px; }
+  }
+
+  @media (max-width:340px){
+    .cta-block{ padding-left:0; padding-right:0; }
+    .calendly-wrap{ padding:0; }
+  }
+
+  @media (prefers-color-scheme: dark){
+    /* Intentional editorial design — the page keeps its off-white body
+       regardless of system theme, matching the brand's "calm, steady"
+       positioning rather than adapting to dark mode. */
+  }
+
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-row">
+    <a href="#top" class="brand">RJK HYPNOSIS</a>
+    <ul class="nav-links">
+      <li><a href="#top" class="current">Coaching</a></li>
+      <li><a href="store.html">Store</a></li>
+    </ul>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<section class="banner">
+  <img src="logo.png" alt="RJK Hypnosis — a hooded figure holding a lantern aloft" class="banner-mark">
+</section>
+
+<section class="hero">
+  <div class="hero-inner">
+    <span class="eyebrow">Mental Performance for Fighters</span>
+    <h1>Enhance Your <em>Mental</em> Game</h1>
+    <p class="hero-sub">One-to-one mental training for fighters — hypnosis and NLP coaching built to sharpen focus, composure, and decision-making when the pressure is highest.</p>
+    <a href="#booking" class="btn">Book a Session</a>
+  </div>
+</section>
+
+<!-- 01 — About Hypnosis and NLP -->
+<section class="block">
+  <div class="block-inner">
+    <div class="section-kicker">
+      <span class="kicker-num">01</span>
+      <span class="kicker-line"></span>
+      <span class="kicker-label">Hypnosis &amp; NLP</span>
+    </div>
+    <div class="block-content">
+      <h2>What Hypnosis and NLP Actually Are</h2>
+      <p>Hypnosis is simply a state of focused attention — closer to the calm in the final seconds before a fight than anything mysterious. NLP, or neuro-linguistic programming, is the study of how your mind processes experience, and how the language you run in your own head shapes what your body does next.</p>
+      <p>Fighters tend to assume performance is decided entirely in the gym. Mostly, it isn't. <strong>Reaction speed, composure when you're hit, the split-second call to commit or hold</strong> — these run on the unconscious mind, faster than conscious thought can keep up with. Hypnosis and NLP work directly at that level: not replacing the hours in the gym, but making sure your mind stops getting in its own way when it matters.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true">
+  <svg width="18" height="24" viewBox="0 0 18 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="9" cy="2.4" r="1.4" fill="currentColor"/>
+    <path d="M9 4.6V7" stroke="currentColor" stroke-width="1.1"/>
+    <rect x="3.5" y="7" width="11" height="12.5" rx="1.4" stroke="currentColor" stroke-width="1.1"/>
+    <line x1="3.5" y1="11" x2="14.5" y2="11" stroke="currentColor" stroke-width="0.9"/>
+    <line x1="3.5" y1="16" x2="14.5" y2="16" stroke="currentColor" stroke-width="0.9"/>
+    <path d="M9 19.5V23" stroke="currentColor" stroke-width="1.1"/>
+  </svg>
+</div>
+
+<!-- 02 — Incorporating Mental Techniques -->
+<section class="block alt">
+  <div class="block-inner">
+    <div class="section-kicker">
+      <span class="kicker-num">02</span>
+      <span class="kicker-line"></span>
+      <span class="kicker-label">In Practice</span>
+    </div>
+    <div class="block-content">
+      <h2>Built Into Camp — Not Bolted On</h2>
+      <p>This isn't a separate practice you do instead of training. It's worked into the sessions you're already running: anchoring a calm state before you spar, rehearsing the walk to the ring until it's boring, or working through the one exchange that keeps replaying in your head until it stops running the show.</p>
+      <p>By fight week, the goal isn't a new technique to remember mid-round. It's one less thing to think about.</p>
+
+      <div class="touchpoints">
+        <div class="touchpoint">
+          <span class="touchpoint-label">In camp</span>
+          <p>Sessions are shaped around what's actually coming up — a specific opponent, a recurring habit under fatigue, a fear that keeps surfacing in the third round.</p>
+        </div>
+        <div class="touchpoint">
+          <span class="touchpoint-label">In sparring</span>
+          <p>Techniques get tested live, not just talked through — so composure under pressure is trained the same way power and timing are.</p>
+        </div>
+        <div class="touchpoint">
+          <span class="touchpoint-label">Fight week</span>
+          <p>Work narrows to the walk-out, the first exchange, and staying present when the crowd and the nerves show up.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true">
+  <svg width="18" height="24" viewBox="0 0 18 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="9" cy="2.4" r="1.4" fill="currentColor"/>
+    <path d="M9 4.6V7" stroke="currentColor" stroke-width="1.1"/>
+    <rect x="3.5" y="7" width="11" height="12.5" rx="1.4" stroke="currentColor" stroke-width="1.1"/>
+    <line x1="3.5" y1="11" x2="14.5" y2="11" stroke="currentColor" stroke-width="0.9"/>
+    <line x1="3.5" y1="16" x2="14.5" y2="16" stroke="currentColor" stroke-width="0.9"/>
+    <path d="M9 19.5V23" stroke="currentColor" stroke-width="1.1"/>
+  </svg>
+</div>
+
+<!-- 03 — Testimonials -->
+<section class="block">
+  <div class="block-inner">
+    <div class="section-kicker">
+      <span class="kicker-num">03</span>
+      <span class="kicker-line"></span>
+      <span class="kicker-label">Testimonials</span>
+    </div>
+    <div class="block-content">
+      <h2>What Fighters Say</h2>
+      <div class="testi-grid">
+
+        <div class="testi-card">
+          <div class="testi-media">
+            <img src="images/boxing-testimonial.jpg" alt="Amateur boxing match, red corner exchanging punches with blue corner">
+          </div>
+          <div class="testi-body">
+            <span class="testi-flag">Placeholder — Rylee to replace with a real quote</span>
+            <p class="testi-quote">“[Placeholder testimonial. Working with Rylee changed how I handled pressure in the ring — replace this with a genuine quote.]”</p>
+            <p class="testi-tag">— Amateur Boxer</p>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-media">
+            <img src="images/mma-testimonial.jpg" alt="MMA cage fight between two fighters, corner names Crosato and Antoney shown on broadcast graphic">
+          </div>
+          <div class="testi-body">
+            <span class="testi-flag">Placeholder — Rylee to replace with a real quote</span>
+            <p class="testi-quote">“[Placeholder testimonial to be added for this fighter.]”</p>
+            <p class="testi-tag">— MMA Fighter</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true">
+  <svg width="18" height="24" viewBox="0 0 18 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="9" cy="2.4" r="1.4" fill="currentColor"/>
+    <path d="M9 4.6V7" stroke="currentColor" stroke-width="1.1"/>
+    <rect x="3.5" y="7" width="11" height="12.5" rx="1.4" stroke="currentColor" stroke-width="1.1"/>
+    <line x1="3.5" y1="11" x2="14.5" y2="11" stroke="currentColor" stroke-width="0.9"/>
+    <line x1="3.5" y1="16" x2="14.5" y2="16" stroke="currentColor" stroke-width="0.9"/>
+    <path d="M9 19.5V23" stroke="currentColor" stroke-width="1.1"/>
+  </svg>
+</div>
+
+<!-- 04 — About Rylee -->
+<section class="block alt">
+  <div class="block-inner">
+    <div class="section-kicker">
+      <span class="kicker-num">04</span>
+      <span class="kicker-line"></span>
+      <span class="kicker-label">About Rylee</span>
+    </div>
+    <div class="block-content">
+      <h2>About Rylee Kellahan</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Rylee is a <strong>Certified Master Practitioner of NLP and Hypnotherapy</strong>, with a background in psychological sciences and hands-on experience in community support and behaviour work — time spent understanding how people actually change, not just how they say they will.</p>
+          <p>Add a personal athletic background of her own, rowing and strength training, that keeps the work grounded in what it actually feels like to push a body under load.</p>
+          <p>There's no fixed program. Rylee works by listening closely to how a fighter talks about pressure, fear, and performance — then applying the specific technique that fits, rather than running everyone through the same script.</p>
+        </div>
+        <div class="about-images">
+          <figure class="cert">
+            <img src="images/hypnosis-certificate.jpg" alt="EAWTC Certified Master Practitioner of Hypnotherapy certificate, awarded to Rylee Kellahan">
+            <figcaption>Certified Master Practitioner of Hypnotherapy — EAWTC</figcaption>
+          </figure>
+          <figure>
+            <img src="images/treatment-room.jpg" alt="Rylee's treatment and consultation room">
+            <figcaption>The consultation room</figcaption>
+          </figure>
+          <figure>
+            <img src="images/gym-brotherhood.jpg" alt="Interior of Brotherhood gym, where Rylee works alongside fighters">
+            <figcaption>Working out of Brotherhood Gym</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 — Final CTA / Booking -->
+<section class="cta-block" id="booking">
+  <div class="cta-inner">
+    <span class="kicker-num">05</span>
+    <h2>Ready to Train Your Mind?</h2>
+    <p>If you're heading into camp, mid-preparation, or just curious whether this is for you — book a time below and let's talk it through.</p>
+  </div>
+  <div class="calendly-wrap">
+    <div class="calendly-inline-widget" data-url="https://calendly.com/ryleekellahan/new-meeting" style="min-width:320px;height:700px;"></div>
+    <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-brand">RJK HYPNOSIS</div>
+  <p class="footer-tagline">Mental clarity, under pressure.</p>
+  <p class="footer-ig">@rjkhypnosis</p>
+  <p class="footer-fine">Coaching page — placeholder testimonials marked above. © RJK Hypnosis.</p>
+</footer>
+
+</body>
+</html>
